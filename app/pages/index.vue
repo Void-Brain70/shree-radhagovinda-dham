@@ -1,0 +1,16 @@
+<script setup>
+import HeroSection from '~/components/home/HeroSection.vue'
+import TempleIntroduction from '~/components/home/TempleIntroduction.vue'
+
+useSeoMeta({
+  title: 'শ্রী রাধাগোবিন্দ ধাম | Shree Radhagovinda Dham',
+  description: 'ভক্তি, প্রেম ও সম্প্রীতির পবিত্র আধ্যাত্মিক স্থান—শ্রী রাধাগোবিন্দ ধাম।',
+})
+</script>
+
+<template>
+  <div>
+    <HeroSection />
+    <TempleIntroduction />
+  </div>
+</template>
